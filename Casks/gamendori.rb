@@ -1,6 +1,6 @@
 cask "gamendori" do
-  version "1.5,8"
-  sha256 "aa408b4330f8c33b01bd6381efe54a38034ed59c2410aa1496a279ae3a84fc19"
+  version "1.6,9"
+  sha256 "7529102fca876acdc252214384c6207229ad34e3203bd2f5b3c7d552059ecadb"
 
   url "https://gamendori.com/downloads/Gamendori-#{version.csv.first}.dmg"
   name "Gamendori"
