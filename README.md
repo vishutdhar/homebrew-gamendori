@@ -1,14 +1,16 @@
 # Gamendori tap
 
-This tap has moved. Gamendori now installs from the Freedom Terminal tap:
+This tap has moved to the Freedom Terminal tap: https://github.com/freedom-terminal/homebrew-tap
+
+## New installs
 
     brew install --cask freedom-terminal/tap/gamendori
 
-The new tap is at https://github.com/freedom-terminal/homebrew-tap.
-
 ## If Gamendori is already installed from this tap
 
-Nothing changes for now. This tap stays live, the app updates itself (Sparkle), and `brew upgrade` follows the same feed.
+Do nothing for now. Do not run the command above: Homebrew sees the installed copy, changes nothing, and keeps it recorded under this tap.
+
+This tap stays live. The app updates itself (Sparkle).
 
 This tap will retire later. Before that date, this page will show the steps to move an installed copy to the new tap.
 
