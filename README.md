@@ -15,7 +15,7 @@ Move it to the new tap with two commands:
 
 The first command removes the app and installs it again from the new tap. Your settings stay. Quit Gamendori first.
 
-Use `reinstall`, not `install`. With a current Homebrew, `install` sees the same version, prints "Not upgrading gamendori" and changes nothing.
+Use `reinstall`, not `install`. With a current Homebrew, `install` sees the same version, prints "Not upgrading gamendori" and leaves the installed copy recorded under this tap.
 
 Run the commands in this order. Homebrew refuses to untap this tap while Gamendori is still installed from it.
 
