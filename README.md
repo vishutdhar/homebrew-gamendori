@@ -18,7 +18,7 @@ The second command removes the app and installs it again from the new tap. Your 
 
 Type the full name `freedom-terminal/tap/gamendori` in the second command. The short name `gamendori` reinstalls from this tap and moves nothing.
 
-Use `reinstall`, not `install`. With Gamendori 1.7 installed and a current Homebrew, `install` prints "Not upgrading gamendori" and leaves the copy recorded under this tap.
+Use `reinstall`, not `install`. With Gamendori 1.7 installed and a current Homebrew, `install` leaves the copy recorded under this tap.
 
 If the third command asks to uninstall Gamendori, answer no. That question means the copy is still recorded under this tap; run the second command again first.
 
