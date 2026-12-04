@@ -8,18 +8,19 @@ This tap is retired. Gamendori now installs from the Freedom Terminal tap: https
 
 ## If Gamendori is already installed from this tap
 
-Move it to the new tap with two commands:
+Quit Gamendori, then move it to the new tap with three commands, in this order:
 
+    brew tap freedom-terminal/tap
     brew reinstall --cask freedom-terminal/tap/gamendori
     brew untap vishutdhar/gamendori
 
-The first command removes the app and installs it again from the new tap. Your settings stay. Quit Gamendori first.
+The second command removes the app and installs it again from the new tap. Your settings stay.
 
-Use `reinstall`, not `install`. With a current Homebrew, `install` sees the same version, prints "Not upgrading gamendori" and leaves the installed copy recorded under this tap.
+Type the full name `freedom-terminal/tap/gamendori` in the second command. The short name `gamendori` reinstalls from this tap and moves nothing.
 
-Run the commands in this order. Homebrew refuses to untap this tap while Gamendori is still installed from it.
+Use `reinstall`, not `install`. With Gamendori 1.7 installed and a current Homebrew, `install` prints "Not upgrading gamendori" and leaves the copy recorded under this tap.
 
-Until both commands have run, use the full name `freedom-terminal/tap/gamendori`. The short name `gamendori` is in both taps, and Homebrew stops with an error.
+If the third command asks to uninstall Gamendori, answer no. That question means the copy is still recorded under this tap; run the second command again first.
 
 This tap gets no new versions. The app still updates itself (Sparkle).
 
